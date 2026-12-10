@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Login | Wurfel Material Handling Services</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Client login and resources for Wurfel Material Handling Services customers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital@0;1&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a href="index.html" class="wordmark">WURFEL<small>Material Handling Services</small></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="client-login.html" class="active">Client Login</a>
+    </nav>
+  </div>
+</header>
+
+<section class="container">
+  <h1>Client Login</h1>
+  <p class="lead" style="color:var(--gray);font-size:1.25rem;margin-bottom:2.5rem;">Sign in to access your project documents, account information, and support resources.</p>
+
+  <div class="contact-grid">
+    <div>
+      <div class="card">
+        <h2>Sign In</h2>
+        <!-- Replace the action with the login page from your portal provider (see notes below). -->
+        <form action="https://YOUR-PORTAL-PROVIDER/login" method="POST">
+          <label for="client-email">Email</label>
+          <input type="email" id="client-email" name="email" required autocomplete="username">
+
+          <label for="client-password">Password</label>
+          <input type="password" id="client-password" name="password" required autocomplete="current-password">
+
+          <button type="submit" class="btn">Sign In</button>
+        </form>
+        <p style="margin-top:1.25rem;font-size:1rem;">Forgot your password or don't have an account yet? <a href="contact.html">Contact us</a> and we will set you up.</p>
+      </div>
+    </div>
+
+    <div class="contact-info">
+      <h2>What You Can Find Here</h2>
+      <ul style="padding-left:1.2rem;">
+        <li>Project documents and layouts</li>
+        <li>Equipment manuals and warranty information</li>
+        <li>Installation and service schedules</li>
+        <li>Invoices and account details</li>
+      </ul>
+      <p>[Edit this list to match what you will actually post for clients.]</p>
+
+      <h2 style="margin-top:2rem;">Need Help?</h2>
+      <p><strong>John Neeb</strong>, President</p>
+      <p><a class="big" href="tel:+15132668014">513-266-8014</a></p>
+      <p><a href="mailto:sales@wurfelmaterialhandling.com">sales@wurfelmaterialhandling.com</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <a href="index.html" class="wordmark">WURFEL</a>
+  <p>Material Handling Services</p>
+  <p>John Neeb, President</p>
+  <p><a href="tel:+15132668014">513-266-8014</a> &nbsp;|&nbsp; <a href="mailto:sales@wurfelmaterialhandling.com">sales@wurfelmaterialhandling.com</a></p>
+  <p>&copy; 2026 Wurfel Material Handling Services</p>
+</footer>
+
+</body>
+</html>

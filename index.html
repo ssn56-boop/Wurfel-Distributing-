@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wurfel Material Handling Services | Storage, Automation &amp; Warehouse Design</title>
-  <meta name="description" content="Wurfel Material Handling Services: storage products, automation integration, and warehouse design.">
+  <title>Wurfel Material Handling Services | Storage, Safety, Pallet Handling &amp; Automation</title>
+  <meta name="description" content="Wurfel Material Handling Services: storage products, safety products, pallet handling, and automation integration.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital@0;1&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
@@ -17,9 +17,18 @@
     <a href="index.html" class="wordmark">WURFEL<small>Material Handling Services</small></a>
     <nav>
       <a href="index.html" class="active">Home</a>
-      <a href="services.html">Services</a>
+      <div class="dropdown">
+        <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Services &#9662;</button>
+        <div class="dropdown-menu">
+          <a href="storage.html">Storage Products</a>
+          <a href="safety.html">Safety Products</a>
+          <a href="pallet.html">Pallet Handling</a>
+          <a href="automation.html">Automation Integration</a>
+        </div>
+      </div>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
+      <a href="reviews.html">Customer Reviews</a>
     </nav>
   </div>
 </header>
@@ -32,7 +41,7 @@
   </div>
 </section>
 
-<div class="strip">Storage Products &nbsp;&bull;&nbsp; Automation Integration &nbsp;&bull;&nbsp; Warehouse Design</div>
+<div class="strip">Storage Products &nbsp;&bull;&nbsp; Safety Products &nbsp;&bull;&nbsp; Pallet Handling &nbsp;&bull;&nbsp; Automation Integration</div>
 
 <section class="container">
   <h2>What We Do</h2>
@@ -40,23 +49,28 @@
     <div class="card">
       <h3>Storage Products</h3>
       <p>Racking, shelving, and storage systems sized and configured for the products you actually handle.</p>
-      <a href="services.html">Learn more &rarr;</a>
+      <a href="storage.html">Learn more &rarr;</a>
+    </div>
+    <div class="card">
+      <h3>Safety Products</h3>
+      <p>Barrier rail, driver cages, and rack protection that keep people and equipment safe.</p>
+      <a href="safety.html">Learn more &rarr;</a>
+    </div>
+    <div class="card">
+      <h3>Pallet Handling</h3>
+      <p>Pallet jacks, stackers, work positioners, and lift tables for moving loads efficiently.</p>
+      <a href="pallet.html">Learn more &rarr;</a>
     </div>
     <div class="card">
       <h3>Automation Integration</h3>
       <p>Conveyors, sorting, and warehouse systems that connect to your existing processes without disrupting them.</p>
-      <a href="services.html">Learn more &rarr;</a>
-    </div>
-    <div class="card">
-      <h3>Warehouse Design</h3>
-      <p>Layouts that reduce wasted movement, make better use of space, and keep your workflow moving.</p>
-      <a href="services.html">Learn more &rarr;</a>
+      <a href="automation.html">Learn more &rarr;</a>
     </div>
   </div>
 </section>
 
-<section class="container section-light" style="max-width:none;">
-  <div style="max-width:1100px;margin:0 auto;">
+<section class="section-light">
+  <div class="container">
     <h2>Why Work With Wurfel</h2>
     <p>[Add one or two sentences here about the company: years in business, the kinds of customers you serve, and what makes your approach different.]</p>
     <p><a href="about.html">Read more about us &rarr;</a></p>
@@ -71,5 +85,6 @@
   <p>&copy; 2026 Wurfel Material Handling Services</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
